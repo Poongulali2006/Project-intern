@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jessica Taylor - Patient Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <main class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>Patients</h2>
+      <ul>
+        <li class="active">Jessica Taylor</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <section class="main">
+      <header class="header">
+        <h1>Patient Details</h1>
+      </header>
+
+      <!-- Blood Pressure Chart -->
+      <div class="card chart-card">
+        <h2>Blood Pressure Trends (Last 6 Months)</h2>
+        <canvas id="bpChart"></canvas>
+      </div>
+
+      <!-- Vitals -->
+      <div class="vitals">
+        <div class="vital-card">
+          <h3>Respiratory Rate</h3>
+          <p id="resp-rate">--</p>
+          <span id="resp-level"></span>
+        </div>
+        <div class="vital-card">
+          <h3>Temperature</h3>
+          <p id="temp">--</p>
+          <span id="temp-level"></span>
+        </div>
+        <div class="vital-card">
+          <h3>Heart Rate</h3>
+          <p id="heart-rate">--</p>
+          <span id="heart-level"></span>
+        </div>
+      </div>
+
+      <!-- Diagnostic List -->
+      <div class="card diag-card">
+        <h2>Diagnostic List</h2>
+        <table id="diag-table">
+          <thead>
+            <tr>
+              <th>Problem</th>
+              <th>Description</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <!-- Lab Results -->
+      <div class="card lab-card">
+        <h2>Lab Results</h2>
+        <ul id="lab-results"></ul>
+      </div>
+    </section>
+
+    <!-- Right Panel -->
+    <aside class="profile">
+      <div class="profile-card">
+        <img id="profile-pic" src="" alt="Jessica Taylor" />
+        <h2 id="p-name">Jessica Taylor</h2>
+        <p id="p-gender"></p>
+        <p id="p-dob"></p>
+        <hr />
+        <h3>Contact Info</h3>
+        <p id="p-contact"></p>
+        <h3>Emergency Contact</h3>
+        <p id="p-emergency"></p>
+        <h3>Insurance Provider</h3>
+        <p id="p-insurance"></p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
